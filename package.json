@@ -3,13 +3,14 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
+  "packageManager": "pnpm@10.33.4",
   "scripts": {
     "dev": "vite --host 0.0.0.0",
     "preview": "vite preview",
     "build": "vite build",
     "lint:js": "eslint . --max-warnings=0",
     "lint:css": "stylelint \"src/**/*.scss\"",
-    "lint": "npm run lint:js && npm run lint:css"
+    "lint": "pnpm run lint:js && pnpm run lint:css"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
@@ -24,9 +25,5 @@
     "vite": "^8.0.1",
     "vite-plugin-image-optimizer": "^2.0.3",
     "vituum": "^2.0.1"
-  },
-  "allowScripts": {
-    "sharp@0.34.5": true,
-    "fsevents@2.3.3": true
   }
 }

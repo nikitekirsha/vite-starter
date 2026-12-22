@@ -5,16 +5,16 @@ starter template for static markup built with vite, vituum, twig, scss, typescri
 ## setup
 
 ```bash
-npm install
+pnpm install
 ```
 
 ## scripts
 
 ```bash
-npm run dev       # dev server
-npm run build     # build to dist
-npm run preview   # preview the built dist
-npm run lint      # eslint + stylelint
+pnpm dev         # dev server
+pnpm build       # build to dist
+pnpm preview     # preview the built dist
+pnpm lint        # eslint + stylelint
 ```
 
 ## structure

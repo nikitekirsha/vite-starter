@@ -1,0 +1,4 @@
+onlyBuiltDependencies:
+  - fsevents
+ignoredBuiltDependencies:
+  - "@parcel/watcher"
